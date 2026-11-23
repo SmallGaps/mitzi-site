@@ -70,3 +70,6 @@ footer a { display: inline-block; padding: 10px 0; }
   .brand svg { width: 68px; height: 68px; }
   h2 { margin-top: 34px; }
 }
+@media (max-width: 360px) {
+  .brand span { font-size: 1.35rem; }
+}

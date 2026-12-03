@@ -1,71 +1,7 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mitzi invite</title>
-<meta name="description" content="A friend invited you to Mitzi, the app for meeting and looking after street cats together.">
-<meta name="robots" content="noindex">
-<link rel="icon" href="img/favicon.png" type="image/png" sizes="64x64">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<meta name="theme-color" content="#f5fafd" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b171d" media="(prefers-color-scheme: dark)">
-<link rel="preload" href="fonts/playpen-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="style.css">
-<style>
-  .invite { padding-top: 8px; }
-  .code { display: inline-block; margin: 6px 0 18px; font-size: 2rem; font-weight: var(--head-weight); letter-spacing: .12em; color: var(--accent); direction: ltr; unicode-bidi: isolate; }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 24px; }
-  .open, .copy { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; font: inherit; font-weight: var(--head-weight); text-decoration: none; cursor: pointer; }
-  .open { background: var(--accent); color: var(--paper); border: 0; }
-  .copy { background: transparent; color: var(--accent); border: 2px solid var(--accent); }
-  .label { display: block; color: var(--soft); font-size: .95rem; }
-</style>
-</head>
-<body>
-<header>
-  <p class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" aria-hidden="true"><ellipse cx="100" cy="189" rx="52" ry="6" fill="#053A4F" opacity="0.12"></ellipse><g stroke-linecap="round" stroke-linejoin="round"><g class="mascot-body"><g class="mascot-tail"><path d="M134 176 C166 178 178 150 164 128 C158 120 150 122 152 130" fill="none" stroke="#22303c" stroke-width="19"></path><path d="M134 176 C166 178 178 150 164 128 C158 120 150 122 152 130" fill="none" stroke="#b9c4ce" stroke-width="13"></path><path d="M134 176 C166 178 178 150 164 128 C158 120 150 122 152 130" fill="none" stroke="#6b7d8e" stroke-width="13" stroke-dasharray="4 10" stroke-linecap="butt"></path></g><path d="M62 186 C50 160 58 128 78 114 C88 107 112 107 122 114 C142 128 150 160 138 186 Q100 191 62 186 Z" fill="#b9c4ce" stroke="#22303c" stroke-width="3.2"></path><path d="M84 186 C80 166 86 142 100 137 C114 142 120 166 116 186 Q100 189 84 186 Z" fill="#ffffff"></path><g stroke="#6b7d8e" stroke-width="4" fill="none"><path d="M63 148 q8 3 14 -3"></path><path d="M60 164 q10 3 16 -3"></path><path d="M137 148 q-8 3 -14 -3"></path><path d="M140 164 q-10 3 -16 -3"></path></g><g><circle cx="86" cy="184" r="10" fill="#ffffff" stroke="#22303c" stroke-width="3"></circle><path d="M83 191 v-3 M89 191 v-3" stroke="#22303c" stroke-width="1.6"></path></g><g class="mascot-wave"><path d="M124 132 C136 124 146 112 150 98" fill="none" stroke="#22303c" stroke-width="18"></path><path d="M124 132 C136 124 146 112 150 98" fill="none" stroke="#b9c4ce" stroke-width="12"></path><g><circle cx="151" cy="94" r="9.5" fill="#ffffff" stroke="#22303c" stroke-width="3"></circle><path d="M148 100.5 v-3 M154 100.5 v-3" stroke="#22303c" stroke-width="1.6"></path></g></g><g class="mascot-bandana"><path d="M68 113 Q100 128 132 113 L102 150 Q100 152 98 150 Z" fill="#053A4F" stroke="#22303c" stroke-width="3"></path><g fill="#ffffff"><circle cx="88" cy="124" r="2.2"></circle><circle cx="104" cy="128" r="2.2"></circle><circle cx="114" cy="122" r="2"></circle><circle cx="98" cy="138" r="2"></circle></g><circle cx="131" cy="114" r="5" fill="#053A4F" stroke="#22303c" stroke-width="2.6"></circle><path d="M134 116 q8 4 10 12 M134 112 q9 -2 13 4" stroke="#053A4F" stroke-width="5" fill="none"></path><path d="M134 116 q8 4 10 12 M134 112 q9 -2 13 4" stroke="#22303c" stroke-width="1.2" fill="none" opacity="0.6"></path></g></g><g><g class="mascot-head"><g><path d="M60 66 L57 33 L45 37 Q45 28 58 24 Q67 26 73 33 L88 48 Z" fill="#b9c4ce" stroke="#22303c" stroke-width="3.2"></path><path d="M64 58 L62 37 L71 38 L80 49 Z" fill="#ff9db5"></path><path d="M112 48 L133 26 L145 27 L142 66 Z" fill="#b9c4ce" stroke="#22303c" stroke-width="3.2"></path><path d="M119 48 L134 32 L140 33 L138 58 Z" fill="#ff9db5"></path><path d="M54 86 C52 58 74 42 100 42 C126 42 148 58 146 86 C146 110 124 122 100 122 C76 122 54 110 54 86 Z" fill="#b9c4ce" stroke="#22303c" stroke-width="3.2"></path><g stroke="#6b7d8e" stroke-width="3.6" fill="none"><path d="M91 49 q2 8 0 14"></path><path d="M100 45 v17"></path><path d="M109 49 q-2 8 0 14"></path><path d="M56 82 q8 0 12 4"></path><path d="M57 92 q8 -1 12 2"></path><path d="M144 82 q-8 0 -12 4"></path><path d="M143 92 q-8 -1 -12 2"></path></g><circle cx="91" cy="102" r="10.5" fill="#ffffff"></circle><circle cx="109" cy="102" r="10.5" fill="#ffffff"></circle><ellipse cx="71" cy="99" rx="7" ry="4" fill="#ff9db5" opacity="0.75"></ellipse><ellipse cx="129" cy="99" rx="7" ry="4" fill="#ff9db5" opacity="0.75"></ellipse><g class="mascot-eyes"><ellipse cx="82" cy="80" rx="7" ry="9" fill="#22303c"></ellipse><ellipse cx="118" cy="80" rx="7" ry="9" fill="#22303c"></ellipse><circle cx="84.5" cy="76.5" r="2.6" fill="#ffffff"></circle><circle cx="120.5" cy="76.5" r="2.6" fill="#ffffff"></circle></g><path d="M95 94 Q100 91 105 94 Q102 99 100 100 Q98 99 95 94 Z" fill="#ff9db5" stroke="#22303c" stroke-width="2"></path><path d="M100 100 q-4 6 -9 3 M100 100 q4 6 9 3" stroke="#22303c" stroke-width="2.5" fill="none"></path><g stroke="#22303c" stroke-width="1.8" fill="none" opacity="0.85"><path d="M80 98 l-25 -5"></path><path d="M80 104 l-26 2"></path><path d="M120 98 l25 -5"></path><path d="M120 104 l26 2"></path></g></g></g></g></g></svg><span><bdi>Mitzi</bdi> · <bdi lang="he">מיצי</bdi> · <bdi lang="ar">ميتسي</bdi></span></p>
-  <ul class="langs">
-    <li><a href="#" data-lang="en">English</a></li>
-    <li><a href="#" data-lang="he" lang="he">עברית</a></li>
-    <li><a href="#" data-lang="ar" lang="ar">العربية</a></li>
-  </ul>
-</header>
-<article class="invite" id="invite">
-  <h1 data-t="title"></h1>
-  <p data-t="body"></p>
-  <span class="label" data-t="code"></span>
-  <span class="code" id="code">······</span>
-  <div class="actions">
-    <a class="open" id="open" href="#" data-t="open"></a>
-    <button class="copy" id="copy" type="button" data-t="copy"></button>
-  </div>
-  <p data-t="steps"></p>
-  <p class="date" data-t="soon"></p>
-</article>
-<footer><a href="https://smallgapsstudio.com/">Small Gaps</a> · <a href="privacy.html" data-t="privacy"></a></footer>
-<script>
-  // The code comes from ?invite=CODE (what Mitzi shares). Only letters and digits are shown.
-  var T = {"en": {"dir": "ltr", "title": "You’re invited to Mitzi!", "body": "Mitzi is a little app for meeting the street cats of Tel Aviv, Jaffa and Bat Yam, collecting them as cards, and looking after them together: who fed them, who saw them, who took them to the vet.", "code": "Invite code", "open": "Open in Mitzi", "copy": "Copy the code", "copied": "Copied!", "steps": "Don’t have Mitzi yet? Install it, then tap this link again, or type the code in Mitzi under Me.", "soon": "Mitzi is in testing with friends right now. App stores are next.", "privacy": "Privacy"}, "he": {"dir": "rtl", "title": "הוזמנתם למיצי!", "body": "מיצי היא אפליקציה קטנה לפגוש את חתולי הרחוב של תל אביב, יפו ובת ים, לאסוף אותם כקלפים ולדאוג להם ביחד: מי האכיל, מי ראה, מי לקח לווטרינר.", "code": "קוד ההזמנה", "open": "לפתוח במיצי", "copy": "להעתיק את הקוד", "copied": "הועתק!", "steps": "עוד אין לכם מיצי? מתקינים, ואז נוגעים בקישור הזה שוב, או מקלידים את הקוד במיצי, בלשונית \"אני\".", "soon": "מיצי בבדיקות עם חברים עכשיו. בקרוב גם בחנויות האפליקציות.", "privacy": "פרטיות"}, "ar": {"dir": "rtl", "title": "وصلتكم دعوة لميتسي!", "body": "ميتسي تطبيق صغير للتعرّف على بسس الشارع بتل أبيب ويافا وبات يام، تجمعوهم ككروت وتهتموا فيهم سوا: مين طعمهم، مين شافهم، مين وداهم عالبيطري.", "code": "كود الدعوة", "open": "افتحوا بميتسي", "copy": "انسخوا الكود", "copied": "انّسخ!", "steps": "لسا ما عندكم ميتسي؟ نزّلوه، وبعدين اكبسوا عالرابط مرة تانية، أو اكتبوا الكود بميتسي، بصفحة \"أنا\".", "soon": "ميتسي بالتجربة مع الأصحاب هلأ. قريباً بمتاجر التطبيقات.", "privacy": "الخصوصية"}};
-  var code = '';
-  try { code = (new URLSearchParams(location.search).get('invite') || location.hash.slice(1)).toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 20) } catch (e) {}
-  var codeEl = document.getElementById('code'), open = document.getElementById('open'), copy = document.getElementById('copy');
-  if (code.length >= 6) { codeEl.textContent = code; open.href = 'mitzi://invite/' + code } else { open.hidden = copy.hidden = true }
-  function setLang(l) {
-    var t = T[l] || T.en, art = document.getElementById('invite');
-    document.documentElement.lang = l; art.lang = l; art.dir = t.dir;
-    document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t[el.getAttribute('data-t')] });
-    try { localStorage.setItem('mitzi.lang', l) } catch (e) {}
-  }
-  var pref = 'en';
-  try { pref = localStorage.getItem('mitzi.lang') || (navigator.language || 'en').slice(0, 2) } catch (e) {}
-  setLang(T[pref] ? pref : 'en');
-  document.querySelectorAll('[data-lang]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); setLang(a.getAttribute('data-lang')) }) });
-  copy.addEventListener('click', function () {
-    var done = function () { var l = document.documentElement.lang; copy.textContent = (T[l] || T.en).copied };
-    if (navigator.clipboard) navigator.clipboard.writeText(code).then(done, function () {}); else done();
-  });
-</script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moved</title><meta name="robots" content="noindex"><link rel="canonical" href="https://smallgapsstudio.com/mitzi/invite">
+<meta http-equiv="refresh" content="0; url=https://smallgapsstudio.com/mitzi/invite">
+<script>location.replace("https://smallgapsstudio.com/mitzi/invite"+location.search+location.hash)</script>
+<style>body{font:17px/1.5 -apple-system,sans-serif;background:#fff;color:#16202a;display:grid;place-items:center;min-height:100vh;margin:0;padding:0 20px}a{color:#053A4F}@media(prefers-color-scheme:dark){body{background:#0b1116;color:#e8eef2}a{color:#3092B5}}</style>
+</head><body><p>This page moved to <a href="https://smallgapsstudio.com/mitzi/invite">https://smallgapsstudio.com/mitzi/invite</a></p></body></html>
